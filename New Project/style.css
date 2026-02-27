@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Orbitron:wght@400..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Orbitron";
+    scroll-behavior: smooth;
+}
+
+body {
+    height: 100vh;
+    background: #3d0099;
+    background: linear-gradient(60deg, rgba(61, 0, 153, 1) 0%, rgba(0, 0, 0, 1) 60%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+section {
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+
+    
+}
+
+.Relógio {
+    background-color: #16023552;
+    height: 30vh;
+    width: 30rem;
+    border-radius: 10px;
+    
+}
+
+span {
+    display: flex;
+    justify-content: space-around;
+    background-color: rgba(0, 0, 0, 0.541);
+    height: 60px;
+    width: 7rem;
+    font-size: 20px;
+    border-radius: 3px;
+    border: none;
+
+}
+
+#Horas {
+    font-size: 40px;
+}
+
+#Minutos {
+    font-size: 40px;
+}
+
+#Segundos {
+    font-size: 40px;
+}
